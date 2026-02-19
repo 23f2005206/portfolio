@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishal Paraji Autade | Portfolio</title>
+    <style>
+        :root { --bg: #0f172a; --text: #f8fafc; --accent: #38bdf8; --card: #1e293b; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; margin: 0; padding: 0; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        header { border-bottom: 2px solid var(--accent); padding-bottom: 1rem; margin-bottom: 2rem; }
+        h1 { color: var(--accent); margin: 0; }
+        .links { margin-top: 10px; }
+        .links a { color: var(--text); text-decoration: none; margin-right: 15px; font-weight: bold; font-size: 0.9rem; }
+        .links a:hover { color: var(--accent); }
+        section { margin-bottom: 2.5rem; }
+        h2 { border-left: 4px solid var(--accent); padding-left: 10px; text-transform: uppercase; font-size: 1.2rem; letter-spacing: 1px; }
+        .card { background: var(--card); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; border: 1px solid #334155; }
+        .tag { display: inline-block; background: #334155; color: var(--accent); padding: 2px 8px; border-radius: 4px; font-size: 0.8rem; margin: 5px 5px 0 0; }
+        .footer { text-align: center; font-size: 0.8rem; color: #94a3b8; padding: 2rem 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>VISHAL PARAJI AUTADE</h1>
+            <p>Data Science & Computer Engineering | GenAI Developer</p>
+            <div class="links">
+                <a href="https://linkedin.com">LinkedIn</a>
+                <a href="https://github.com">GitHub</a>
+                <span>Contact: <!--email_off-->23f2005206@ds.study.iitm.ac.in<!--/email_off--></span>
+            </div>
+        </header>
+
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>Dual-degree undergraduate bridging Data Science and Computer Engineering. Currently focused on Generative AI development, building intelligent and scalable applications with practical problem-solving skills.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="card">
+                <strong>IIT Madras</strong> | B.S. in Data Science (2023 – Present)
+                <br><small>Diploma in Programming (Completed) | Diploma in Data Science (Final Phase)</small>
+            </div>
+            <div class="card">
+                <strong>DY Patil International University</strong> | B.Tech in CSE (2023 – Present)
+                <br><small>Relevant: Embedded Systems, Computer Vision, GenAI</small>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div>
+                <span class="tag">Python</span> <span class="tag">SQL</span> <span class="tag">Vue.js</span> <span class="tag">Scikit-learn</span> 
+                <span class="tag">PyTorch</span> <span class="tag">LangChain</span> <span class="tag">RAG</span> <span class="tag">Power BI</span>
+                <span class="tag">Git</span> <span class="tag">Linux</span> <span class="tag">MQTT</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="card">
+                <h3>Cinema Audience Forecasting</h3>
+                <p>Time series forecasting using LGBM & XGBoost to predict theater attendance.</p>
+                <span class="tag">Time Series</span> <span class="tag">Machine Learning</span>
+            </div>
+            <div class="card">
+                <h3>Vehicle Parking System</h3>
+                <p>Full-stack platform with Redis caching, Celery tasks, and automated email alerts.</p>
+                <span class="tag">Vue.js</span> <span class="tag">Flask</span> <span class="tag">Redis</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Built for IITM Portfolio Assignment</p>
+            <p>Required Email: <!--email_off-->23f2005206@ds.study.iitm.ac.in<!--/email_off--></p>
+        </footer>
+    </div>
+</body>
+</html>
